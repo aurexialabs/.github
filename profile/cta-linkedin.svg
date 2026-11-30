@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 52" width="300" height="52" role="img" aria-label="LinkedIn"><title>LinkedIn</title><defs>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FBEBC4"/><stop offset=".45" stop-color="#C6A274"/><stop offset="1" stop-color="#8A6A3E"/>
+</linearGradient>
+<linearGradient id="goldh" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#C6A274" stop-opacity="0"/><stop offset=".5" stop-color="#F3DDA8"/><stop offset="1" stop-color="#C6A274" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="light" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#FFF3D6" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#070B0E"/><stop offset=".55" stop-color="#0A1216"/><stop offset="1" stop-color="#0C1A20"/>
+</linearGradient>
+<radialGradient id="warm" cx=".2" cy=".1" r=".7"><stop offset="0" stop-color="#C6A274" stop-opacity=".16"/><stop offset="1" stop-color="#C6A274" stop-opacity="0"/></radialGradient>
+<radialGradient id="cool" cx=".9" cy=".95" r=".7"><stop offset="0" stop-color="#6FD8EA" stop-opacity=".12"/><stop offset="1" stop-color="#6FD8EA" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow2" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter>
+<clipPath id="clip"><rect width="300" height="52" rx="16"/></clipPath></defs><style>@font-face{font-family:'Cinzel';font-style:normal;font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAASkABAAAAAACWAAAARIAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgSYcKgZgP1NUQVQcAFQRCAqIEIZ2ATYCJAMgCxIABCAFgygHIAwHG5wHUZQwShfBzwTTzQfpjngzZoxqx82HhddOZ9IZOpkMvw/+P+7Nc9+vlbYWrbxcE6EAxyjCFSwEm/Fw9v5zrpnaI/OLiwXTYJIWWJPTNnsSlZOL8uB3+9udepJIkvfKA484CCvl4uV/Y+HUWqu3L9ZMkmipn75aaF+SmCR3xCxBSAyJIST1ptKeEgiNiLop9hgeDltUJFSRKDt9jv0IAikAMCI+EYjNhJCNGXllYLA1afvAgAu4G71WQewDPWQ6l7FMbHJQygVSw3RWwGdWFGAjLVQD8HhrwW/wY+pnIgdkwDb2OFxa6QUvtNUgtZObJ1klKGFHSQLOW9EMIeEnSIr6v8nbwkEYKWgX/6cj+aVF++jLbzAiA2EBWnBIw97eoUVZKw4cxCZH8QrHs1Mh4xpJly1PAfs2I2my5Soo9Vt3++qtp25i5ahQvCQEUALWQAuATgDglicmPCFfgFG/mEghQI+lIlJQxFShH1RdC8VT9TiibunaNZh09SqRg6R2QunGDZx8/TpN1qnOhExByjogUQEiB2wbaPL+KFqwhufETn811gBhO6hRKKPEEVlHHgjRHlgBhGsPYImffDhiPS+d2NExEb4AjjPV9TN1bP4+FtvAgJTIQKdD3V6rdmH9Lncg3fbjp33mbDl8/fAWbG9Na68A0p304hcuIEKmnkuRJKaATkf6Y2wtR8zUyDOp3BUfKh+uBSF2K2ST9jFJQiCsL68j5eTr2KuYtHwxEq/M8MkFQmIw8JY0Y4+4rqxmcXd3zaJ15eJzpWl0fLgz5PflxUsNDfat+vPywDUyKdbMo3zvmL0yMbuIQB9s0jiZt9ymzAbUwBXB9z3IK06ZpbL3fJbm8dzDrNDT3LP4X/C+PRGh2W7BaX+bpvHEHOc7ykpG+FLZw8qfUNSNDjLw+Dggawq3H00WyrkTJy3AcGlkfaAVZaJ4NGINq0YVhkP1N4Nmibqu+vVDSmeXpy+ucXt5Oyhp7UpoafVt1Ji0zlFxCudpETm47Z8ZcXeOr6AiQ0WQ4eB9FxXP2XLlPVrKSVn+Gw2e7mohbVezSj+zlMAErUOt++2roQlQaWbP1L5RUNxfEEEZMN4gx60qGbi+cfn7CEzAOoSTZ+5BozLOxUYGXYr2yDG8DofEhiLuDx3nF+CnfokVgHtoN03rs3PI84DPAAi3xDRB0Ic1ILVdGH82LVxQChYTIjavQrzayfQbnNAztoLIRaEXcuoR8AYtngws4ZncN8+xc3qyi/I8Hf+5vkFYPVBGGgep+g0YTdSpXQctJyGCbMhJWQcI90jVqc8Ygh5Oioj6dRG08J2dbIhWh34iDSde887SGqARI1Cgdp3g/w9pFqBFv16BCqTJVipVIV66EoELp/Ne/xGlBL06pejXo1UJQbshPZqIQgQIMtlYBQrt6nSxk8T7A17Nvlmnfn2c3rH4QYX+2zxyStljkY3ad+nqAwAA) format('woff2');}.cz{font-family:'Cinzel',Georgia,serif;font-style:normal;font-weight:600;}
+.tw{animation:tw 5s ease-in-out infinite;opacity:.25}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+.sweep{animation:sweep 6s cubic-bezier(.45,0,.25,1) infinite}
+@keyframes sweep{0%{transform:translateX(-30%)}100%{transform:translateX(130%)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 60s linear infinite}
+.spinr{transform-box:fill-box;transform-origin:center;animation:spin 90s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.breathe{transform-box:fill-box;transform-origin:center;animation:breathe 4s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><g clip-path="url(#clip)"><rect x="1" y="1" width="298" height="50" rx="26" fill="url(#bg)" stroke="#6FD8EA" stroke-opacity=".8" stroke-width="1.4"/><svg x="1" y="1" width="298" height="50"><rect x="-80" y="0" width="70" height="52" fill="url(#light)" opacity=".35" transform="skewX(-20)"><animate attributeName="x" values="-90;360;360" keyTimes="0;.3;1" dur="5s" begin="1.5s" repeatCount="indefinite"/></rect></svg><text x="150" y="31.5" class="cz" font-size="14" fill="#6FD8EA" text-anchor="middle" letter-spacing="4" >LINKEDIN</text></g></svg>
