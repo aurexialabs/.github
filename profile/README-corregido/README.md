@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="aurexia-banner.jpg" width="100%" alt="Aurexia Labs — Human Intelligence First. Technology evolves. Humanity leads." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/aurexia-banner.jpg" width="100%" alt="Aurexia Labs — Human Intelligence First. Technology evolves. Humanity leads." />
 
-<img src="hero-signal.svg" width="100%" alt="Aurexia Labs — Designing cognitive business ecosystems where human intelligence and artificial intelligence work together." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/hero-signal.svg" width="100%" alt="Aurexia Labs — Designing cognitive business ecosystems where human intelligence and artificial intelligence work together." />
 
-<a href="#manifesto"><img src="nav-manifesto.svg" height="42" alt="Manifesto" /></a>
-<a href="#founders"><img src="nav-founders.svg" height="42" alt="Founders" /></a>
-<a href="#ecosystem"><img src="nav-ecosystem.svg" height="42" alt="Ecosystem" /></a>
-<a href="#human-gate"><img src="nav-human-gate.svg" height="42" alt="Human Gate" /></a>
-<a href="#methodology"><img src="nav-methodology.svg" height="42" alt="Methodology" /></a>
+<a href="#manifesto"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-manifesto.svg" height="42" alt="Manifesto" /></a>
+<a href="#founders"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-founders.svg" height="42" alt="Founders" /></a>
+<a href="#ecosystem"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-ecosystem.svg" height="42" alt="Ecosystem" /></a>
+<a href="#human-gate"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-human-gate.svg" height="42" alt="Human Gate" /></a>
+<a href="#methodology"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-methodology.svg" height="42" alt="Methodology" /></a>
 <br />
-<a href="#industries"><img src="nav-industries.svg" height="42" alt="Industries" /></a>
-<a href="#technology"><img src="nav-technology.svg" height="42" alt="Technology" /></a>
-<a href="#studio"><img src="nav-studio.svg" height="42" alt="Creative Studio" /></a>
-<a href="#lab"><img src="nav-lab.svg" height="42" alt="Showcase" /></a>
-<a href="#connect"><img src="nav-connect.svg" height="42" alt="Connect" /></a>
+<a href="#industries"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-industries.svg" height="42" alt="Industries" /></a>
+<a href="#technology"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-technology.svg" height="42" alt="Technology" /></a>
+<a href="#studio"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-studio.svg" height="42" alt="Creative Studio" /></a>
+<a href="#lab"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-lab.svg" height="42" alt="Showcase" /></a>
+<a href="#connect"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-connect.svg" height="42" alt="Connect" /></a>
 
 # A U R E X I A &nbsp; L A B S
 
@@ -36,7 +36,7 @@
 <br />
 
 <a name="manifesto"></a>
-<img src="section-01.svg" width="100%" alt="01 — Beyond Artificial Intelligence" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-01.svg" width="100%" alt="01 — Beyond Artificial Intelligence" />
 
 At Aurexia Labs, we believe that the future of intelligent organizations begins with understanding people.
 
@@ -52,9 +52,9 @@ We design intelligence with purpose.**
 <br />
 
 <a name="founders"></a>
-<img src="section-02.svg" width="100%" alt="02 — Founders & Human Intelligence" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-02.svg" width="100%" alt="02 — Founders & Human Intelligence" />
 
-<img src="founders.svg" width="100%" alt="Founders of Aurexia Labs: Sander Luis Dueñas Boza, co-founder (infrastructure and autonomous engines), and Birgit Anna Stadlmair (Bixi), founder (cognitive architecture and neuromarketing)." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/founders.svg" width="100%" alt="Founders of Aurexia Labs: Sander Luis Dueñas Boza, co-founder (infrastructure and autonomous engines), and Birgit Anna Stadlmair (Bixi), founder (cognitive architecture and neuromarketing)." />
 
 **Together we form a whole:** one brings the technical architecture, the other the human understanding. We complement each other to design systems with judgment, sensitivity and solidity.
 
@@ -68,9 +68,9 @@ That experience shapes everything we build: technology that serves people, respe
 <br />
 
 <a name="ecosystem"></a>
-<img src="section-03.svg" width="100%" alt="03 — Our Intelligence Ecosystem" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-03.svg" width="100%" alt="03 — Our Intelligence Ecosystem" />
 
-<img src="ecosystem-orbit.svg" width="100%" alt="The Aurexia Intelligence Ecosystem: human intelligence at the core, Human Gate governance, intelligent orchestration and ten specialized domains in orbit." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/ecosystem-orbit.svg" width="100%" alt="The Aurexia Intelligence Ecosystem: human intelligence at the core, Human Gate governance, intelligent orchestration and ten specialized domains in orbit." />
 
 <details>
 <summary><b>Explore every domain</b></summary>
@@ -94,7 +94,7 @@ That experience shapes everything we build: technology that serves people, respe
 
 <br />
 
-<img src="section-04.svg" width="100%" alt="04 — Human Intelligence at the Center" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-04.svg" width="100%" alt="04 — Human Intelligence at the Center" />
 
 Our architectural philosophy places people at the center of intelligent systems.
 
@@ -134,9 +134,9 @@ graph TD
 <br />
 
 <a name="human-gate"></a>
-<img src="section-05.svg" width="100%" alt="05 — Human Gate" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-05.svg" width="100%" alt="05 — Human Gate" />
 
-<img src="human-gate-flow.svg" width="100%" alt="Human Gate protocol: AI proposal, risk assessment, human approval, authorized execution, verification and audit." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/human-gate-flow.svg" width="100%" alt="Human Gate protocol: AI proposal, risk assessment, human approval, authorized execution, verification and audit." />
 
 ### Intelligence with responsibility.
 
@@ -174,9 +174,9 @@ flowchart LR
 <br />
 
 <a name="methodology"></a>
-<img src="section-06.svg" width="100%" alt="06 — Our Methodology" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-06.svg" width="100%" alt="06 — Our Methodology" />
 
-<img src="methodology-timeline.svg" width="100%" alt="Methodology in seven phases: Discovery, Strategic Audit, Architecture, Prototyping, Implementation, Governance, Evolution." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/methodology-timeline.svg" width="100%" alt="Methodology in seven phases: Discovery, Strategic Audit, Architecture, Prototyping, Implementation, Governance, Evolution." />
 
 ### Phase 0 — Understand before building
 
@@ -203,9 +203,9 @@ We believe that technology should solve real problems, not create additional com
 <br />
 
 <a name="industries"></a>
-<img src="section-07.svg" width="100%" alt="07 — Industry Intelligence" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-07.svg" width="100%" alt="07 — Industry Intelligence" />
 
-<img src="industry-intelligence.svg" width="100%" alt="Industry intelligence: hospitality, real estate, wellness and services, international commerce, enterprise operations, customer experience, marketing and creative, education and knowledge, financial information." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/industry-intelligence.svg" width="100%" alt="Industry intelligence: hospitality, real estate, wellness and services, international commerce, enterprise operations, customer experience, marketing and creative, education and knowledge, financial information." />
 
 <details>
 <summary><b>Industries we explore</b></summary>
@@ -232,11 +232,11 @@ Every industry has different needs. Every organization has its own identity.
 <br />
 
 <a name="technology"></a>
-<img src="section-08.svg" width="100%" alt="08 — Technology & Architecture" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-08.svg" width="100%" alt="08 — Technology & Architecture" />
 
 Our technology selection is driven by the requirements of each project, rather than loyalty to a single provider.
 
-<img src="tech-architecture.svg" width="100%" alt="Technology layers: Intelligence, Engineering, Trust and Experience." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/tech-architecture.svg" width="100%" alt="Technology layers: Intelligence, Engineering, Trust and Experience." />
 
 <details>
 <summary><b>Areas of development and integration</b></summary>
@@ -262,13 +262,13 @@ Our approach combines established technologies with emerging capabilities, selec
 <br />
 
 <a name="studio"></a>
-<img src="section-09.svg" width="100%" alt="09 — Creative Intelligence Studio" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-09.svg" width="100%" alt="09 — Creative Intelligence Studio" />
 
 Technology is not only functional. It can also be emotional, memorable and extraordinary.
 
-<img src="showcase-creative-studio.svg" width="100%" alt="Aurexia Creative Studio — real product footage: photo enhancement, ads in every format, cinematic reels and property dossiers." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/showcase-creative-studio.svg" width="100%" alt="Aurexia Creative Studio — real product footage: photo enhancement, ads in every format, cinematic reels and property dossiers." />
 
-<img src="showcase-video-studio.svg" width="100%" alt="Aurexia Video Studio — AI avatar productions, bilingual property walkthroughs and cinematic sales films." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/showcase-video-studio.svg" width="100%" alt="Aurexia Video Studio — AI avatar productions, bilingual property walkthroughs and cinematic sales films." />
 
 **Featured film · FutureVision XPRIZE submission**
 
@@ -276,7 +276,7 @@ Technology is not only functional. It can also be emotional, memorable and extra
 
 *THE WORLD BETWEEN OUR HANDS* — our film submitted to the **FutureVision XPRIZE**, produced by Aurexia Labs and published on [Lumina Vibes](https://www.youtube.com/@LuminaVibesMusic).
 
-<img src="creative-studio.svg" width="100%" alt="Creative Intelligence Studio: cinematic production, storytelling, visual identity, hyperrealistic experiences, original music, interactive presentations, premium real estate and hospitality, multilingual content." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/creative-studio.svg" width="100%" alt="Creative Intelligence Studio: cinematic production, storytelling, visual identity, hyperrealistic experiences, original music, interactive presentations, premium real estate and hospitality, multilingual content." />
 
 <details>
 <summary><b>Our creative work</b></summary>
@@ -297,7 +297,7 @@ We believe that the strongest digital experiences combine technical precision wi
 
 <br />
 
-<img src="naliria-sound-studio.svg" width="100%" alt="NALIRIA Sound Studio — original music, sound identity and productions by Aurexia Labs." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/naliria-sound-studio.svg" width="100%" alt="NALIRIA Sound Studio — original music, sound identity and productions by Aurexia Labs." />
 
 **NALIRIA Sound Studio** is the sound identity of Aurexia Labs: original compositions, covers and visual identity, and the music behind our cinematic productions.
 
@@ -321,11 +321,11 @@ We believe that the strongest digital experiences combine technical precision wi
 <br />
 
 <a name="lab"></a>
-<img src="section-10.svg" width="100%" alt="10 — Private Project Showcase" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-10.svg" width="100%" alt="10 — Private Project Showcase" />
 
 This GitHub organization is the public technical space of Aurexia Labs — a showcase of what we have built, not a list of promises.
 
-<img src="research-radar.svg" width="100%" alt="Research and development radar: eight capabilities, built and evolving, source code private." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/research-radar.svg" width="100%" alt="Research and development radar: eight capabilities, built and evolving, source code private." />
 
 <details>
 <summary><b>Public repository roadmap</b></summary>
@@ -348,23 +348,23 @@ This GitHub organization is the public technical space of Aurexia Labs — a sho
 
 ### Built by Aurexia — Our Living Ecosystem
 
-<img src="showcase-command-center.svg" width="100%" alt="Aurexia Command Center — 3D command map of Gran Canaria with every Aurexia project, agent and product in orbit." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/showcase-command-center.svg" width="100%" alt="Aurexia Command Center — 3D command map of Gran Canaria with every Aurexia project, agent and product in orbit." />
 
 <p align="center">
-<img src="showcase-resort.svg" width="49%" alt="Aurexia Hotel OS — agentic hotel concept, Hospitality Intelligence." />
-<img src="showcase-villa.svg" width="49%" alt="Boutique wellness retreat — multilingual concierge, Hospitality Intelligence." />
-<img src="showcase-conjunto.svg" width="49%" alt="Residencial Urano Saturno — cinematic visualisation, Real Estate Intelligence." />
-<img src="showcase-noche.svg" width="49%" alt="Night architecture film — hyperrealistic renders, Real Estate Intelligence." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/showcase-resort.svg" width="49%" alt="Aurexia Hotel OS — agentic hotel concept, Hospitality Intelligence." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/showcase-villa.svg" width="49%" alt="Boutique wellness retreat — multilingual concierge, Hospitality Intelligence." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/showcase-conjunto.svg" width="49%" alt="Residencial Urano Saturno — cinematic visualisation, Real Estate Intelligence." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/showcase-noche.svg" width="49%" alt="Night architecture film — hyperrealistic renders, Real Estate Intelligence." />
 </p>
 
-<img src="showcase-urano-film.svg" width="100%" alt="Residencial Urano Saturno — cinematic film from orbit to doorstep: Atlantic, Gran Canaria, Telde, the villa, inside." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/showcase-urano-film.svg" width="100%" alt="Residencial Urano Saturno — cinematic film from orbit to doorstep: Atlantic, Gran Canaria, Telde, the villa, inside." />
 
-<img src="lab-status.svg" width="100%" alt="Built by Aurexia — our living ecosystem: Command Center, Creative Intelligence Studio, NALIRIA Sound Studio, Social Intelligence, Real Estate Intelligence, Hospitality Intelligence, App Factory." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/lab-status.svg" width="100%" alt="Built by Aurexia — our living ecosystem: Command Center, Creative Intelligence Studio, NALIRIA Sound Studio, Social Intelligence, Real Estate Intelligence, Hospitality Intelligence, App Factory." />
 
 
 ### Live Portfolio — Projects in the Real World
 
-<img src="live-portfolio.svg" width="100%" alt="Live portfolio: Cyborg System, El Jardín de la Bruja, El Buda de la Fortuna, Escapadas Románticas, Cosmo Group Enterprise, Salis Tokenization, SALIS Global Commerce, Humor con Canas." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/live-portfolio.svg" width="100%" alt="Live portfolio: Cyborg System, El Jardín de la Bruja, El Buda de la Fortuna, Escapadas Románticas, Cosmo Group Enterprise, Salis Tokenization, SALIS Global Commerce, Humor con Canas." />
 
 | Project | What it is | Status |
 | :--- | :--- | :--- |
@@ -379,7 +379,7 @@ This GitHub organization is the public technical space of Aurexia Labs — a sho
 
 ### The Aurexia Universe
 
-<img src="aurexia-universe.svg" width="100%" alt="The Aurexia universe: our book, original animated series, original music, YouTube, TikTok, Instagram, Amazon and Shopify." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/aurexia-universe.svg" width="100%" alt="The Aurexia universe: our book, original animated series, original music, YouTube, TikTok, Instagram, Amazon and Shopify." />
 
 | Channel | Where |
 | :--- | :--- |
@@ -390,7 +390,7 @@ This GitHub organization is the public technical space of Aurexia Labs — a sho
 | TikTok · **@beautysoulcoach** | [tiktok.com/@beautysoulcoach](https://www.tiktok.com/@beautysoulcoach) |
 | Instagram · **@aurexialabs** | [instagram.com/aurexialabs](https://www.instagram.com/aurexialabs) |
 
-<img src="statement-private-source.svg" width="100%" alt="Innovation beyond open-source visibility. Private source code does not mean unfinished technology. We build. We implement. We continuously evolve." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/statement-private-source.svg" width="100%" alt="Innovation beyond open-source visibility. Private source code does not mean unfinished technology. We build. We implement. We continuously evolve." />
 
 **Proprietary Technology · Private Source Code.**
 Selected repositories, reference implementations and demonstrations will be published progressively after technical review, testing and documentation.
@@ -400,17 +400,17 @@ Client-specific implementations, proprietary systems, credentials and confidenti
 <br />
 
 <a name="insights"></a>
-<img src="section-11.svg" width="100%" alt="11 — Aurexia Insights" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-11.svg" width="100%" alt="11 — Aurexia Insights" />
 
-<img src="aurexia-insights.svg" width="100%" alt="Aurexia Insights: Human Gate and AI governance, AI for hospitality, agentic business ecosystems, human intelligence first." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/aurexia-insights.svg" width="100%" alt="Aurexia Insights: Human Gate and AI governance, AI for hospitality, agentic business ecosystems, human intelligence first." />
 
 Our thinking on human-centered AI, governance and intelligent business ecosystems is published on LinkedIn.
 
 <br />
 
-<img src="section-12.svg" width="100%" alt="12 — Our Principles" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-12.svg" width="100%" alt="12 — Our Principles" />
 
-<img src="principles.svg" width="100%" alt="Our principles: human intelligence first, technology with purpose, transparency over hype, architecture before automation, security and privacy by design, creativity without limits, continuous learning, responsible innovation, respect for human individuality." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/principles.svg" width="100%" alt="Our principles: human intelligence first, technology with purpose, transparency over hype, architecture before automation, security and privacy by design, creativity without limits, continuous learning, responsible innovation, respect for human individuality." />
 
 <details>
 <summary><b>Our principles</b></summary>
@@ -431,14 +431,14 @@ Our thinking on human-centered AI, governance and intelligent business ecosystem
 <br />
 
 <a name="connect"></a>
-<img src="section-13.svg" width="100%" alt="13 — Connected Identity" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-13.svg" width="100%" alt="13 — Connected Identity" />
 
-<img src="connected-identity.svg" width="100%" alt="Connected identity: Aurexia Labs website (corporate), GitHub (technical authority), LinkedIn (professional authority)." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/connected-identity.svg" width="100%" alt="Connected identity: Aurexia Labs website (corporate), GitHub (technical authority), LinkedIn (professional authority)." />
 
 <div align="center">
 
-<a href="https://aurexialabs.com"><img src="cta-website.svg" height="52" alt="aurexialabs.com" /></a>
-<a href="https://www.linkedin.com/in/birgit-bixi-stadlmair-80422bba"><img src="cta-linkedin.svg" height="52" alt="LinkedIn" /></a>
+<a href="https://aurexialabs.com"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/cta-website.svg" height="52" alt="aurexialabs.com" /></a>
+<a href="https://www.linkedin.com/in/birgit-bixi-stadlmair-80422bba"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/cta-linkedin.svg" height="52" alt="LinkedIn" /></a>
 
 </div>
 
@@ -446,7 +446,7 @@ Our thinking on human-centered AI, governance and intelligent business ecosystem
 
 <div align="center">
 
-<img src="footer-connected.svg" width="100%" alt="Intelligence connected. Human understanding. Artificial intelligence. Shared purpose." />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/footer-connected.svg" width="100%" alt="Intelligence connected. Human understanding. Artificial intelligence. Shared purpose." />
 
 # INTELLIGENCE CONNECTED.
 
@@ -456,7 +456,7 @@ Our thinking on human-centered AI, governance and intelligent business ecosystem
 
 <br />
 
-<img src="section-es.svg" width="100%" alt="Aurexia Labs en Español — Primero, la inteligencia humana" />
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-es.svg" width="100%" alt="Aurexia Labs en Español — Primero, la inteligencia humana" />
 
 ## Primero, la inteligencia humana.
 
@@ -509,7 +509,7 @@ La humanidad lidera.
 
 Canary Islands · Spain · Europe
 
-<a href="https://aurexialabs.com"><img src="cta-website.svg" height="52" alt="www.aurexialabs.com" /></a>
+<a href="https://aurexialabs.com"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/cta-website.svg" height="52" alt="www.aurexialabs.com" /></a>
 
 © 2026 Aurexia Labs
 
