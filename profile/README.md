@@ -10,16 +10,18 @@
 <a href="#studio"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-studio.svg" height="42" alt="Creative Studio" /></a>
 <a href="#lab"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-lab.svg" height="42" alt="Showcase" /></a>
 <a href="#connect"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/nav-connect.svg" height="42" alt="Connect" /></a>
-A U R E X I A   L A B S
-HUMAN INTELLIGENCE FIRST
-Technology evolves. Humanity leads.
 
-Designing cognitive business ecosystems where human intelligence and artificial intelligence work together.
 
-Official Website · Canary Islands · Europe
-Your business doesn't need more tools.
-It needs connected intelligence.
-</div>
+
+
+<h1>A U R E X I A &nbsp; L A B S</h1>
+<h3>HUMAN INTELLIGENCE FIRST</h3>
+<p><strong>Technology evolves. Humanity leads.</strong></p>
+<p><em>Designing cognitive business ecosystems where human intelligence and artificial intelligence work together.</em></p>
+<p><a href="https://aurexialabs.com">Official Website</a> · Canary Islands · Europe</p>
+<hr />
+<h3>Your business doesn't need more tools.</h3>
+<h3>It needs connected intelligence.</h3></div>
 <a name="manifesto"></a>
 <img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/section-01.svg" width="100%" alt="01 — Beyond Artificial Intelligence" />
 
@@ -335,4 +337,3 @@ Canary Islands · Spain · Europe
 <a href="https://aurexialabs.com"><img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/cta-website.svg" height="52" alt="www.aurexialabs.com" /></a>
 
 © 2026 Aurexia Labs
-
