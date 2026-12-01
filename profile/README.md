@@ -98,6 +98,12 @@ That experience shapes everything we build: technology that serves people, respe
 
 Our architectural philosophy places people at the center of intelligent systems.
 
+<img src="https://raw.githubusercontent.com/aurexialabs/.github/main/profile/human-intelligence-architecture.svg" width="100%" alt="Human Intelligence at the Center: human intelligence leads strategy and the Human Gate; intelligent orchestration connects specialized AI agents, memory and context, data and business intelligence, automation and digital experiences; monitoring feeds back to people." />
+
+<details>
+<summary><b>Technical Reference Architecture</b></summary>
+<br />
+
 ```mermaid
 graph TD
     H["HUMAN INTELLIGENCE"]
@@ -128,6 +134,8 @@ graph TD
     style G fill:#C6A274,color:#111111
     style O fill:#203D47,color:#ffffff
 ```
+
+</details>
 
 *Conceptual reference architecture. Individual implementations are adapted to each organization's requirements, infrastructure and risk profile.*
 
